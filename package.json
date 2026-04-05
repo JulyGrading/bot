@@ -1,0 +1,19 @@
+{
+  "name": "x8-discord-bot",
+  "version": "1.0.0",
+  "description": "X8 Discord Bot - Online presence & status",
+  "main": "keep-alive.js",
+  "scripts": {
+    "start": "node keep-alive.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ws": "^8.20.0"
+  }
+}
